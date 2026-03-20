@@ -1,0 +1,1 @@
+# protalk-wordpress-ai-content-generator
